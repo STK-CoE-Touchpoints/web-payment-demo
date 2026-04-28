@@ -19,7 +19,10 @@ export default defineConfig({
   server: {
     fs: {
       // Permite que Vite lea archivos TypeScript del submodule fuera de src
-      allow: [path.resolve(__dirname, './external/shared-payment-platform')],
+      allow: [
+        path.resolve(__dirname, '.'),
+        path.resolve(__dirname, './external/shared-payment-platform'),
+      ],
     },
   },
 });
